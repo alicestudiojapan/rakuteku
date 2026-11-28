@@ -11,6 +11,16 @@
   },
   "products": [
     {
+      "id": "switchbot-curtain3",
+      "title": "SwitchBot カーテン3",
+      "description": "工事や配線なしでカーテンレールに取り付けて、カーテンの開け閉めを自動にできます。",
+      "status": "公開",
+      "amazon": "",
+      "rakuten": "",
+      "a8": "https://px.a8.net/svt/ejp?a8mat=4BGS1A+C508CI+4W9U+BW8O2&a8ejpredirect=https%3A%2F%2Fwww.switchbot.jp%2Fproducts%2Fswitchbot-curtain3",
+      "moshimo": ""
+    },
+    {
       "id": "shark-lc103j",
       "title": "Shark EVOPOWER SYSTEM FIT コードレススティッククリーナー LC103J",
       "description": "髪の毛が絡みにくいヘッドで、ワンタッチでハンディにもなるスティック掃除機です。",
