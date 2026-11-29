@@ -11,6 +11,16 @@
   },
   "products": [
     {
+      "id": "tiger-cok-b220",
+      "title": "タイガー 電気圧力鍋 COOKPOT COK-B220",
+      "description": "材料を入れてボタン1つで調理できる、1台11役の電気圧力鍋です。お手入れパーツは3点だけです。",
+      "status": "公開",
+      "amazon": "",
+      "rakuten": "",
+      "a8": "https://px.a8.net/svt/ejp?a8mat=4BGS1A+C9RP6Q+4OAC+BW8O2&a8ejpredirect=https%3A%2F%2Fstore.tiger-corporation.com%2Fproducts%2Fcok-b",
+      "moshimo": ""
+    },
+    {
       "id": "switchbot-curtain3",
       "title": "SwitchBot カーテン3",
       "description": "工事や配線なしでカーテンレールに取り付けて、カーテンの開け閉めを自動にできます。",
