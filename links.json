@@ -11,6 +11,16 @@
   },
   "products": [
     {
+      "id": "hario-ichizenya",
+      "title": "HARIO 一膳屋（電子レンジ用炊飯器）XRCPN-1",
+      "description": "オール国産耐熱ガラス製の、中身が見える電子レンジ用炊飯器です。白米1合なら600Wで加熱10分、1度炊きでOK。パーツが少なくお手入れも簡単で、炊飯以外の電子レンジ調理にも使えます。",
+      "status": "公開",
+      "amazon": "",
+      "rakuten": "",
+      "a8": "https://px.a8.net/svt/ejp?a8mat=4BGS1A+CDCATE+4XPI+BW8O2&a8ejpredirect=https%3A%2F%2Fshop.hariocorp.co.jp%2Fproducts%2Fxrcp-1",
+      "moshimo": ""
+    },
+    {
       "id": "shinku-packun-plus2",
       "title": "ワイドシステム 真空パックんplus2（本体＋フレッシュパックんL・M）",
       "description": "ボタンを押すだけで、真空からシールまで自動でできる真空パック器です。専用ロールとカッターを本体に収納でき、食材の大きさに合わせて袋を作れます。",
