@@ -11,6 +11,16 @@
   },
   "products": [
     {
+      "id": "tiger-mixer-sks-r100",
+      "title": "タイガー ミキサー SKS-R100",
+      "description": "ミルカップとお茶ミルカップがついたミキサーです。ミキサーカップとミキサーふたは食器洗い乾燥機に対応（刃・ミルカップなどは食洗機不可）。タイガー独自の「トルネード水流」で上下を均一に混ぜ、3種の形の刃を組み合わせたチタンコート6枚刃で、にんじんなどのかたい食材や角氷も細かく粉砕します。",
+      "status": "公開",
+      "amazon": "",
+      "rakuten": "",
+      "a8": "https://px.a8.net/svt/ejp?a8mat=4BGS1A+C9RP6Q+4OAC+BW8O2&a8ejpredirect=https%3A%2F%2Fstore.tiger-corporation.com%2Fproducts%2Fsks-r",
+      "moshimo": ""
+    },
+    {
       "id": "switchbot-lock-ultra-max",
       "title": "SwitchBot ロックUltra Max",
       "description": "今の鍵の室内側に後付けするスマートロックです。スマホから鍵の開け閉めができ、対応する鉄製ドアならマグネットで取り付けるだけ（鉄製以外のドアは付属の吸着プレートで設置）。1回の充電で約1年使えて、充電中も予備電池で施解錠できます。対応ドアは購入前に公式ページで確認してください。",
